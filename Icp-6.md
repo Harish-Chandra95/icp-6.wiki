@@ -1,4 +1,4 @@
-                                                   ****ICP-6****
+                                                   ICP-6
 
 
 ****Harish Chandra Jyoshi****
