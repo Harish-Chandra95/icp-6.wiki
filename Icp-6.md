@@ -25,11 +25,11 @@
 
 ![](https://github.com/Harish-Chandra95/icp-6/blob/master/Documentation/reg%20sc.PNG)
 
-5. Screenshot of output login page
+5. Screenshot of output login page deployed in web
 
 ![](https://github.com/Harish-Chandra95/icp-6/blob/master/Documentation/login%20page.PNG)
 
-6. Screenshot of output registration page
+6. Screenshot of output registration page deployed in web
 
 ![](https://github.com/Harish-Chandra95/icp-6/blob/master/Documentation/Registration.PNG)
 
@@ -38,5 +38,5 @@
 
 1. https://ionicframework.com/getting-started
 
-2. Youtube
+2. https://www.youtube.com/watch?v=K78lyFkzgQs&index=4&list=PLYxzS__5yYQljbuGjaeugpqs9U07gS5P5
   
